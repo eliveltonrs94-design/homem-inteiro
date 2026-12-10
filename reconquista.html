@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reconquista Sem Implorar</title>
+<meta name="claude:search" content="Página de vendas de um guia digital para homens depois de um término: plano de 21 dias, mensagens respeitosas e um conselheiro de conversa por IA. Visual escuro e sóbrio com cartão animado mostrando um textão sendo trocado por uma mensagem madura.">
+<meta name="description" content="Plano de 21 dias para o homem que levou um fora agir sem implorar: 30 mensagens respeitosas, roteiro da primeira conversa e Conselheiro IA no Claude grátis.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sério, direto, de homem para homem; sem gritaria nem falsa urgência
+   IDEA: caderno de treino do homem que voltou ao eixo — plano com dias riscados
+   PICTURE: um cartão de "plano" animado que mostra a virada da dor para o rumo
+   COLOUR and TYPE: grafite profundo + osso + vinho como acento; Archivo 800 + Inter
+   LAYOUT: faixa escura no topo, seções largas alternando osso e grafite, oferta em cartão */
+:root{color-scheme:light;--bg:#f2ede4;--ink:#16181d;--mut:#585c66;--dark:#121419;--dark2:#1b1e25;--acc:#9b2f2a;--acc2:#2f4a5a;--line:#ddd5c7;--card:#fbf8f2;--ok:#2f6b4a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.06;text-wrap:balance;margin:0 0 14px;letter-spacing:-.015em}
+h1{font-size:clamp(34px,5.4vw,58px);font-weight:800}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:800}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 14px}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(48px,6vw,88px) max(5vw,18px)}
+.dark{background:var(--dark);color:#efeae0}.dark .mut{color:#a7a59f}
+.mut{color:var(--mut)}
+.top{background:var(--dark);color:#efeae0;padding:10px max(5vw,18px);font-size:14px;text-align:center}
+.top b{color:#fff}
+.top .marca{font-family:Archivo,Inter,sans-serif;font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:#fff;border:1px solid #ffffff55;padding:2px 8px;border-radius:3px;margin-right:10px;white-space:nowrap}
+.hero{background:linear-gradient(180deg,var(--dark) 0%,var(--dark2) 100%);color:#efeae0;padding:clamp(36px,5vw,72px) max(5vw,18px) clamp(48px,6vw,84px)}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"a c" "b c";column-gap:clamp(28px,4vw,56px);row-gap:8px;align-items:center}.ha{grid-area:a;align-self:end}.hb{grid-area:b;align-self:start}.hero .plano{grid-area:c}.sub.curta{display:none}
+.hero{position:relative;overflow:hidden}.hero::after{content:"";position:absolute;right:-10%;top:10%;width:60vw;height:60vw;max-width:720px;max-height:720px;background:radial-gradient(closest-side,rgba(155,47,42,.35),transparent);pointer-events:none}.hero .wrap{position:relative;z-index:1}
+.kicker{display:inline-block;font-size:14px;font-weight:600;color:#e7c9c3;background:rgba(155,47,42,.28);border:1px solid rgba(231,201,195,.25);padding:5px 12px;border-radius:99px;margin-bottom:18px}
+.hero p.sub{font-size:19px;color:#cfcac0;max-width:56ch;margin-bottom:22px}
+.selos{display:flex;flex-wrap:wrap;gap:8px 18px;margin:16px 0 0;font-size:14px;color:#cfcac0}
+.selos span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#6fae86;margin-right:8px;vertical-align:1px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:14px 28px;border-radius:10px;background:var(--acc);color:#fff;font-weight:700;font-size:18px;text-decoration:none;box-shadow:0 10px 30px -10px rgba(155,47,42,.7);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.preco-hero{margin-top:12px;font-size:15px;color:#a7a59f}
+/* cartão animado */
+.plano{background:#f7f3ea;color:var(--ink);border-radius:18px;padding:22px;box-shadow:0 30px 60px -25px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.06);position:relative;overflow:hidden;min-height:380px}
+.plano .cab{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--mut);border-bottom:1px dashed var(--line);padding-bottom:10px;margin-bottom:14px}
+.plano .cab b{color:var(--ink);font-family:Archivo,sans-serif;font-size:16px}
+.cena{position:absolute;left:22px;right:22px;top:66px;opacity:0;transform:translateY(10px);transition:opacity .6s,transform .6s}
+.cena.on{opacity:1;transform:none}
+.bolha{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px;font-size:15px;line-height:1.45}
+.bolha.ruim{border-color:#e3b7b2;background:#fbefed}
+.bolha.boa{border-color:#b8d5c3;background:#eef6f0}
+.rot{font-size:12px;font-weight:700;text-transform:none;margin-bottom:4px}
+.rot.r{color:var(--acc)}.rot.g{color:var(--ok)}
+.risco{text-decoration:line-through;text-decoration-color:var(--acc);text-decoration-thickness:2px;color:#8a8a8a}
+.medidor{margin:8px 0 14px}
+.medidor .lbl{display:flex;justify-content:space-between;font-size:14px;margin-bottom:6px}
+.medidor .barra{height:12px;border-radius:99px;background:#e7e1d5;overflow:hidden}
+.medidor .barra i{display:block;height:100%;border-radius:99px;background:var(--acc);transition:width 1.4s ease}
+.medidor.g .barra i{background:var(--ok)}
+.dias{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:6px}
+.dias span{aspect-ratio:1;border-radius:6px;background:#e7e1d5;display:grid;place-items:center;font-size:12px;color:var(--mut);transition:background .3s,color .3s}
+.dias span.x{background:var(--ink);color:#fff}
+.nota{font-size:12px;color:var(--mut);margin-top:10px}
+/* seções */
+.dor{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:26px}
+.dor div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.dor b{display:block;font-family:Archivo,sans-serif;font-size:18px;margin-bottom:6px}
+.linha{position:relative;margin-top:30px;padding-left:28px;border-left:2px solid #3a3d45}
+.linha div{position:relative;margin-bottom:22px}
+.linha div::before{content:"";position:absolute;left:-36px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px var(--dark)}
+.linha b{color:#fff}
+.passos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.passos div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.passos .n{width:38px;height:38px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:800;margin-bottom:12px;font-family:Archivo,sans-serif}
+.entregas{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:26px}
+.entregas div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.entregas .q{font-family:Archivo,sans-serif;font-size:30px;font-weight:800;color:var(--acc);line-height:1}
+.entregas b{display:block;margin:6px 0 4px}
+.entregas p{font-size:15px;color:var(--mut);margin:0}
+table{width:100%;border-collapse:collapse;margin-top:24px;font-size:16px}
+th,td{padding:13px 14px;border-bottom:1px solid #2f323a;text-align:left;vertical-align:top}
+th{font-family:Archivo,sans-serif;font-size:17px}
+td.n{color:#e2a29b}td.s{color:#9fd3b2}
+.quem{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:24px}
+.quem div{border-radius:14px;padding:22px;background:var(--card);border:1px solid var(--line)}
+.quem ul{margin:8px 0 0;padding-left:20px}.quem li{margin-bottom:8px}
+.quem .nao{background:#f6ecea;border-color:#e9cdc8}
+.fontes{font-size:14px;color:var(--mut);margin-top:16px}
+.dado{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:24px}
+.dado div{background:var(--dark2);border-radius:14px;padding:20px;color:#efeae0}
+.dado .v{font-family:Archivo,sans-serif;font-size:clamp(34px,4vw,46px);font-weight:800;color:#fff;line-height:1}
+.dado p{font-size:15px;color:#bdb9b0;margin:8px 0 0}
+.oferta{max-width:760px;margin:26px auto 0;background:var(--card);border:2px solid var(--ink);border-radius:20px;padding:clamp(22px,4vw,36px);box-shadow:0 30px 60px -30px rgba(0,0,0,.35)}
+.pilha{list-style:none;margin:0 0 18px;padding:0}
+.pilha li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.pilha li span:last-child{white-space:nowrap;color:var(--mut)}
+.pilha li.bonus span:first-child::before{content:"Bônus · ";color:var(--acc);font-weight:700}
+.total{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin:14px 0}
+.total s{color:var(--mut)}
+.total .p{font-family:Archivo,sans-serif;font-size:clamp(46px,7vw,64px);font-weight:800;line-height:1}
+.aviso8{background:#fff4dc;border:1px solid #ecd59e;border-radius:12px;padding:12px 14px;font-size:15px;margin:14px 0}
+.oferta .btn{width:100%}
+.garantia{display:grid;grid-template-columns:120px minmax(0,1fr);gap:24px;align-items:center;max-width:820px;margin:0 auto}
+.selo{width:120px;height:120px;border-radius:50%;border:3px solid var(--ink);display:grid;place-items:center;text-align:center;font-family:Archivo,sans-serif;font-weight:800;line-height:1.05;font-size:15px}
+.selo b{font-size:36px;display:block}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+summary{cursor:pointer;padding:16px 18px;font-weight:600;min-height:44px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";font-weight:800;color:var(--acc)}
+details[open] summary::after{content:"–"}
+details p{padding:0 18px 16px;margin:0;color:#3d4048}
+.faq{max-width:820px;margin:24px auto 0}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(18,20,25,.97);color:#fff;padding:10px max(4vw,14px);display:flex;justify-content:space-between;align-items:center;gap:12px;transform:translateY(110%);transition:transform .3s}
+.barra.on{transform:none}
+.barra .btn{min-height:48px;padding:10px 20px;font-size:16px}
+.barra small{color:#a7a59f;display:block}
+footer{background:var(--dark);color:#8f8c86;font-size:14px;padding:36px max(5vw,18px) 96px}
+footer a{color:#cfcac0}
+.centro{text-align:center}
+.cross{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:22px}
+.cross a{display:block;padding:18px;border-radius:14px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none}
+.cross a b{display:block;font-family:Archivo,sans-serif;font-size:18px}
+@media(max-width:860px){.hero .grid{grid-template-columns:1fr;grid-template-areas:"a" "c" "b";row-gap:18px}.sub.longa{display:none}.sub.curta{display:block}.hero{padding-top:22px}.kicker{margin-bottom:12px}.hero h1{font-size:clamp(31px,8.4vw,44px)}.hero .plano{min-height:290px;padding:16px}.hero .cena{left:16px;right:16px;top:56px}.hero .btn{width:100%}.passos{grid-template-columns:1fr}.quem{grid-template-columns:1fr}}
+@media(max-width:600px){body{font-size:16px}.garantia{grid-template-columns:1fr;justify-items:center;text-align:center}table{font-size:14px}th,td{padding:10px 8px}.barra span.t{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.cena,.medidor .barra i,.dias span,.btn{transition:none}}
+</style>
+<!-- Pixel do Meta: troque 1491694996257841 pelo ID do pixel da conta de anúncios desta linha antes de publicar fora do claude.ai -->
+<script>/*
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1491694996257841');fbq('track','PageView');
+*/</script>
+</head><body>
+<div class="top"><span class="marca">Homem Inteiro</span><b>Feito só para homens.</b> Sem manipulação, sem joguinho, sem promessa mentirosa.</div>
+<header class="hero"><div class="wrap grid">
+<div class="ha">
+<span class="kicker">Para o homem que levou um fora</span>
+<h1>Ela foi embora. O seu orgulho não precisa ir junto.</h1>
+</div>
+<div class="plano" aria-label="Demonstração do plano">
+<div class="cab"><b>Dia 1 de 21</b><span>Conselheiro IA</span></div>
+
+<div class="cena"><div class="rot r">O que você ia mandar às 2h da manhã</div><div class="bolha ruim">Eu sei que errei, por favor me dá mais uma chance, eu mudo, eu faço qualquer coisa, não consigo viver sem você...</div><div class="medidor"><div class="lbl"><span>Chance de afastar mais</span><b>alta</b></div><div class="barra"><i data-w="88%"></i></div></div></div>
+<div class="cena"><div class="rot r">O Conselheiro aponta</div><div class="bolha ruim"><span class="risco">por favor</span> · <span class="risco">eu faço qualquer coisa</span> · <span class="risco">não consigo viver sem você</span></div><div class="bolha">Soa como medo, não como mudança. Ela vai ler pressão e vai precisar se defender.</div></div>
+<div class="cena"><div class="rot g">Versão de homem com rumo</div><div class="bolha boa">"Te devo um pedido de desculpas por como eu agi. Você não merecia. Não precisa responder."</div><div class="medidor g"><div class="lbl"><span>Respeito por você mesmo</span><b>de volta</b></div><div class="barra"><i data-w="82%"></i></div></div></div>
+<div class="cena" data-x="7"><div class="rot g">Fase 1 · parar de sangrar</div><div class="dias"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span></div><p class="nota">Uma tarefa por dia, até 20 minutos. Exemplo ilustrativo.</p></div>
+
+</div>
+<div class="hb">
+<p class="sub longa">O plano de 21 dias para parar de implorar, voltar a se respeitar e, se ainda houver espaço, reabrir a conversa do jeito que um homem de verdade faz. Com 30 mensagens prontas e um conselheiro de IA que revisa cada uma antes de você enviar.</p>
+<p class="sub curta">21 dias para parar de implorar e voltar a se respeitar. 30 mensagens prontas e um conselheiro de IA que revisa antes de você enviar.</p>
+<a class="btn" href="https://pay.kiwify.com.br/ha0IVHM?src=pagina-reconquista" data-compra="reconquista">Quero o plano · R$ 37</a>
+<div class="selos"><span>Pagamento único</span><span>Acesso imediato</span><span>Garantia de 7 dias</span><span>Conselheiro IA no Claude grátis</span></div>
+</div>
+</div></header>
+
+<section class="band"><div class="wrap">
+<h2>Você sabe exatamente como é isso</h2>
+<p class="mut" style="max-width:68ch">O término não dói só pela falta dela. Dói no orgulho. Dói ver que você virou o cara que manda mensagem e fica olhando se ela visualizou.</p>
+<div class="dor"><div><b>Relendo conversas antigas</b>Procurando o momento exato em que tudo desandou, de madrugada, sem conseguir dormir.</div><div><b>Vigiando o perfil dela</b>Stories, visto por último, quem curtiu. Cada detalhe vira tortura.</div><div><b>O textão no rascunho</b>Você escreveu, apagou, escreveu de novo. Sabe que não deveria mandar.</div><div><b>O orgulho no chão</b>Você implorou, prometeu mudar, e sentiu ela ficar ainda mais distante.</div></div>
+</div></section>
+
+<section class="band dark"><div class="wrap">
+<h2>O que acontece quando o homem age no desespero</h2>
+<div class="linha"><div><b>Semana 1:</b> implora, manda textão, liga várias vezes. Ela se fecha para se proteger.</div><div><b>Semana 2:</b> tenta ciúme, indireta nos stories ou recado por amigos. Ela confirma que fez a escolha certa.</div><div><b>Semana 3:</b> bloqueio. Agora qualquer tentativa parece perseguição.</div><div><b>Depois:</b> ou ele some no fundo do poço, ou aprende do jeito difícil o que este plano ensina em 21 dias.</div></div>
+
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Como funciona, em 3 passos</h2>
+<div class="passos"><div><div class="n">1</div><h3>Faça o diagnóstico</h3><p class="mut">Descubra qual das 6 situações é a sua: término recente, bloqueado, moram juntos, têm filhos, ela com outro, ou ela disse não.</p></div><div><div class="n">2</div><h3>Siga um dia por vez</h3><p class="mut">Uma tarefa por dia, até 20 minutos: parar de errar, voltar ao eixo e, se fizer sentido, reabrir a conversa.</p></div><div><div class="n">3</div><h3>Revise antes de enviar</h3><p class="mut">Cole a sua mensagem no Conselheiro IA (Claude grátis). Ele mostra como ela vai ler e sugere uma versão madura.</p></div></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2>O que tem dentro</h2>
+<div class="entregas"><div><div class="q">21</div><b>dias de plano guiado</b><p>Três fases de 7 dias, com ajuste para cada uma das 6 situações.</p></div><div><div class="q">30</div><b>mensagens respeitosas</b><p>Para cada momento: quando ela procura, retomar contato, convite, depois do café, filhos.</p></div><div><div class="q">1</div><b>roteiro da primeira conversa</b><p>O que dizer, o que perguntar e o que nunca fazer no reencontro.</p></div><div><div class="q">7</div><b>erros que afastam</b><p>E o que fazer no lugar de cada um, já nas primeiras 72 horas.</p></div><div><div class="q">1</div><b>módulo Quando parar</b><p>Os sinais claros de que é hora de seguir em frente com dignidade.</p></div><div><div class="q">3</div><b>prompts do Conselheiro IA</b><p>Revisor de mensagens, simulador de conversa difícil e diário do plano.</p></div></div>
+</div></section>
+
+<section class="band dark"><div class="wrap">
+<h2>Sozinho × com o Reconquista Sem Implorar</h2>
+<div style="overflow-x:auto"><table><thead><tr><th></th><th>Sozinho</th><th>Com o Reconquista Sem Implorar</th></tr></thead><tbody><tr><td>Primeira reação</td><td class="n">Implorar e mandar textão</td><td class="s">Pausa de contato com tarefa diária</td></tr><tr><td>Mensagens</td><td class="n">Escritas no impulso, de madrugada</td><td class="s">30 modelos + revisão do Conselheiro IA</td></tr><tr><td>Situações difíceis</td><td class="n">Mesmo conselho genérico para tudo</td><td class="s">Plano por situação: bloqueio, filhos, ela com outro</td></tr><tr><td>Reencontro</td><td class="n">Pedir para voltar no primeiro café</td><td class="s">Roteiro que mostra mudança sem pressionar</td></tr><tr><td>Se ela disser não</td><td class="n">Insistir até virar inconveniente</td><td class="s">Módulo Quando parar, com dignidade</td></tr><tr><td>Você no final</td><td class="n">Orgulho no chão</td><td class="s">Cabeça erguida, com ou sem ela</td></tr></tbody></table></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>É para você?</h2>
+<div class="quem"><div><h3>É para você se</h3><ul><li>Você levou um fora e não quer mais agir no desespero.</li><li>Quer uma chance honesta de conversar de novo, se ela quiser.</li><li>Quer recuperar o respeito por você mesmo, qualquer que seja o final.</li><li>Prefere método e clareza a conselho de amigo.</li></ul></div><div class="nao"><h3>Não é para você se</h3><ul><li>Você quer técnica para manipular, provocar ciúme ou &#x27;fazer ela ficar obcecada&#x27;.</li><li>Você quer garantia de que ela vai voltar. Ninguém pode dar isso.</li><li>Houve violência ou ameaça na relação. Aí o caminho é outro: procure ajuda.</li><li>Você não aceita um &#x27;não&#x27; como resposta.</li></ul></div></div>
+<p class="fontes">Por que este guia é diferente: a maioria dos produtos de reconquista vende &#x27;gatilhos mentais&#x27; e promessas de que a pessoa volta. Este aqui foi feito para homens, ensina a comunicar com respeito e tem um módulo inteiro sobre quando parar. A decisão de voltar é sempre dela.</p>
+</div></section>
+
+<section class="band dark" id="oferta"><div class="wrap">
+<h2 class="centro">Tudo o que você recebe</h2>
+<div class="oferta">
+<ul class="pilha"><li class=""><span>Guia Reconquista Sem Implorar (plano de 21 dias por situação)</span><span>R$ 37</span></li><li class=""><span>30 mensagens respeitosas para cada momento</span><span>incluso</span></li><li class=""><span>Roteiro da primeira conversa</span><span>incluso</span></li><li class=""><span>Conselheiro IA: 3 prompts prontos para o Claude grátis</span><span>incluso</span></li><li class="bonus"><span>Guia A Conversa Difícil Sem Briga (libera no 8º dia)</span><span>bônus</span></li><li class="bonus"><span>Cupom de 30% no Pacote Vida a Dois, válido 7 dias (libera no 8º dia)</span><span>cupom</span></li></ul>
+<div class="total"><span>Tudo isso, pagamento único:</span><span class="p">R$ 37</span></div>
+<div class="aviso8"><b>Atenção ao prazo:</b> o guia principal chega na hora. O bônus A Conversa Difícil Sem Briga e o cupom de 30% são liberados no 8º dia depois da compra, logo após o fim da garantia de 7 dias. O cupom vale por 7 dias a partir da liberação.</div>
+<a class="btn" href="https://pay.kiwify.com.br/ha0IVHM?src=pagina-reconquista" data-compra="reconquista">Quero o plano</a>
+<p class="mut centro" style="margin:12px 0 0;font-size:14px">Pagamento único, acesso imediato ao material principal, garantia de 7 dias.</p>
+</div>
+</div></section>
+
+<section class="band"><div class="garantia">
+<div class="selo"><span><b>7</b>dias de<br>garantia</span></div>
+<div><h2>Garantia de 7 dias, sem pergunta</h2><p>Entre, leia, comece o plano. Se em até 7 dias você achar que não é para você, peça o reembolso pela própria plataforma e recebe 100% do valor de volta. Simples assim.</p></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2 class="centro">Dúvidas frequentes</h2>
+<div class="faq"><details><summary>Isso garante que ela volta?</summary><p>Não. Ninguém pode garantir isso, e desconfie de quem promete. O guia te ajuda a parar de fazer o que afasta, a se reerguer e a ter a melhor chance honesta de uma conversa, se ela quiser. A decisão é dela.</p></details><details><summary>Tem alguma técnica de manipulação ou gatilho mental?</summary><p>Não. Nada de ciúme provocado, sumiço estratégico para causar falta ou mensagem para gerar culpa. Isso destrói a confiança, que é a única coisa que sustenta uma volta.</p></details><details><summary>Funciona se eu estiver bloqueado?</summary><p>O plano tem um caminho específico para quem está bloqueado, e ele começa por respeitar o bloqueio: sem conta falsa e sem recado por terceiros. O foco passa a ser você e a porta fica aberta para quando ela quiser.</p></details><details><summary>Preciso pagar o Claude para usar o Conselheiro IA?</summary><p>Não. O Conselheiro funciona no plano grátis do Claude, que tem limite de uso por período. O plano Pro (cerca de US$ 20 por mês) só vale a pena se você quiser conversas longas todo dia.</p></details><details><summary>Quando recebo os bônus?</summary><p>O guia principal chega na hora, no e-mail da compra. O bônus A Conversa Difícil Sem Briga e o cupom de 30% são liberados no 8º dia, depois do fim da garantia de 7 dias. O cupom vale por 7 dias a partir da liberação.</p></details><details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Peça o reembolso pela própria plataforma e recebe 100% do valor.</p></details><details><summary>Alguém vai saber que eu comprei?</summary><p>A compra aparece no seu cartão ou Pix com o nome da plataforma de pagamento. O material chega no seu e-mail e fica numa área de membros com login seu.</p></details></div>
+</div></section>
+
+<section class="band dark"><div class="wrap">
+<h2>Da mesma linha Vida a Dois Masculina</h2>
+<p class="mut">Cada guia resolve uma dor. Se você comprar um, os outros aparecem com desconto no checkout e na página de obrigado.</p>
+<div class="cross"><a href="intimidade.html"><b>Intimidade Sem Ansiedade</b><span class="mut">21 dias para destravar a cabeça na hora H.</span></a><a href="mapa-do-prazer.html"><b>Mapa do Prazer Dela</b><span class="mut">O que ninguém te ensinou sobre o prazer dela.</span></a><a href="alem-do-tamanho.html"><b>Além do Tamanho</b><span class="mut">14 dias para acabar com a comparação.</span></a></div>
+</div></section>
+
+<footer><div class="wrap">
+<p>Reconquista Sem Implorar é um material educativo de comunicação e desenvolvimento pessoal. Não garante reconciliação, que depende da decisão livre da outra pessoa, e não substitui acompanhamento psicológico.</p>
+<p>Homem Inteiro · Linha Vida a Dois Masculina · Produto digital entregue pela Kiwify. Este site não é afiliado ao Facebook nem à Meta. Resultados dependem da aplicação de cada pessoa e não são garantidos.</p>
+<p>Precisa de apoio emocional agora? CVV, ligação gratuita 24 horas: 188.</p>
+</div></footer>
+
+<div class="barra"><span class="t"><b>Reconquista Sem Implorar</b><small>R$ 37 · garantia de 7 dias</small></span><a class="btn" href="https://pay.kiwify.com.br/ha0IVHM?src=pagina-reconquista" data-compra="reconquista">Quero o meu</a></div>
+<script>
+{
+const cenas=[...document.querySelectorAll('.cena')];let i=0;
+const mostra=n=>{cenas.forEach((c,k)=>c.classList.toggle('on',k===n));
+  const c=cenas[n];if(!c)return;
+  c.querySelectorAll('.barra i[data-w]').forEach(b=>{b.style.width='0';requestAnimationFrame(()=>requestAnimationFrame(()=>b.style.width=b.dataset.w))});
+  const d=[...c.querySelectorAll('.dias span')];d.forEach(s=>s.classList.remove('x'));d.forEach((s,k)=>{if(k<+c.dataset.x)setTimeout(()=>s.classList.add('x'),120*k)});};
+const reduz=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(cenas.length){mostra(reduz?cenas.length-1:0);if(!reduz)setInterval(()=>{i=(i+1)%cenas.length;mostra(i)},2300);}
+const barra=document.querySelector('.barra'),alvo=document.querySelector('.hero');
+if(barra&&alvo){const io=new IntersectionObserver(([e])=>barra.classList.toggle('on',!e.isIntersecting));io.observe(alvo);}
+document.querySelectorAll('a[data-compra]').forEach(a=>a.addEventListener('click',()=>{try{window.fbq&&fbq('track','InitiateCheckout',{content_name:a.dataset.compra,value:37,currency:'BRL'})}catch(e){}}));
+}
+</script>
+</body></html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compra confirmada</title>
+<meta name="claude:search" content="Página de obrigado da linha Vida a Dois Masculina: confirma a compra, explica onde acessar o material e oferece o Pacote com os outros guias da linha por R$ 97. Visual escuro e sóbrio.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sério, direto, de homem para homem; sem gritaria nem falsa urgência
+   IDEA: caderno de treino do homem que voltou ao eixo — plano com dias riscados
+   PICTURE: um cartão de "plano" animado que mostra a virada da dor para o rumo
+   COLOUR and TYPE: grafite profundo + osso + vinho como acento; Archivo 800 + Inter
+   LAYOUT: faixa escura no topo, seções largas alternando osso e grafite, oferta em cartão */
+:root{color-scheme:light;--bg:#f2ede4;--ink:#16181d;--mut:#585c66;--dark:#121419;--dark2:#1b1e25;--acc:#9b2f2a;--acc2:#2f4a5a;--line:#ddd5c7;--card:#fbf8f2;--ok:#2f6b4a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.06;text-wrap:balance;margin:0 0 14px;letter-spacing:-.015em}
+h1{font-size:clamp(34px,5.4vw,58px);font-weight:800}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:800}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 14px}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(48px,6vw,88px) max(5vw,18px)}
+.dark{background:var(--dark);color:#efeae0}.dark .mut{color:#a7a59f}
+.mut{color:var(--mut)}
+.top{background:var(--dark);color:#efeae0;padding:10px max(5vw,18px);font-size:14px;text-align:center}
+.top b{color:#fff}
+.hero{background:linear-gradient(180deg,var(--dark) 0%,var(--dark2) 100%);color:#efeae0;padding:clamp(36px,5vw,72px) max(5vw,18px) clamp(48px,6vw,84px)}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,4vw,56px);align-items:center}
+.kicker{display:inline-block;font-size:14px;font-weight:600;color:#e7c9c3;background:rgba(155,47,42,.28);border:1px solid rgba(231,201,195,.25);padding:5px 12px;border-radius:99px;margin-bottom:18px}
+.hero p.sub{font-size:19px;color:#cfcac0;max-width:56ch}
+.selos{display:flex;flex-wrap:wrap;gap:8px 18px;margin:18px 0 26px;font-size:14px;color:#cfcac0}
+.selos span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#6fae86;margin-right:8px;vertical-align:1px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:14px 28px;border-radius:10px;background:var(--acc);color:#fff;font-weight:700;font-size:18px;text-decoration:none;box-shadow:0 10px 30px -10px rgba(155,47,42,.7);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.preco-hero{margin-top:12px;font-size:15px;color:#a7a59f}
+/* cartão animado */
+.plano{background:#f7f3ea;color:var(--ink);border-radius:18px;padding:22px;box-shadow:0 30px 60px -25px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.06);position:relative;overflow:hidden;min-height:380px}
+.plano .cab{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--mut);border-bottom:1px dashed var(--line);padding-bottom:10px;margin-bottom:14px}
+.plano .cab b{color:var(--ink);font-family:Archivo,sans-serif;font-size:16px}
+.cena{position:absolute;left:22px;right:22px;top:66px;opacity:0;transform:translateY(10px);transition:opacity .6s,transform .6s}
+.cena.on{opacity:1;transform:none}
+.bolha{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px;font-size:15px;line-height:1.45}
+.bolha.ruim{border-color:#e3b7b2;background:#fbefed}
+.bolha.boa{border-color:#b8d5c3;background:#eef6f0}
+.rot{font-size:12px;font-weight:700;text-transform:none;margin-bottom:4px}
+.rot.r{color:var(--acc)}.rot.g{color:var(--ok)}
+.risco{text-decoration:line-through;text-decoration-color:var(--acc);text-decoration-thickness:2px;color:#8a8a8a}
+.medidor{margin:8px 0 14px}
+.medidor .lbl{display:flex;justify-content:space-between;font-size:14px;margin-bottom:6px}
+.medidor .barra{height:12px;border-radius:99px;background:#e7e1d5;overflow:hidden}
+.medidor .barra i{display:block;height:100%;border-radius:99px;background:var(--acc);transition:width 1.4s ease}
+.medidor.g .barra i{background:var(--ok)}
+.dias{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:6px}
+.dias span{aspect-ratio:1;border-radius:6px;background:#e7e1d5;display:grid;place-items:center;font-size:12px;color:var(--mut);transition:background .3s,color .3s}
+.dias span.x{background:var(--ink);color:#fff}
+.nota{font-size:12px;color:var(--mut);margin-top:10px}
+/* seções */
+.dor{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:26px}
+.dor div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.dor b{display:block;font-family:Archivo,sans-serif;font-size:18px;margin-bottom:6px}
+.linha{position:relative;margin-top:30px;padding-left:28px;border-left:2px solid #3a3d45}
+.linha div{position:relative;margin-bottom:22px}
+.linha div::before{content:"";position:absolute;left:-36px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px var(--dark)}
+.linha b{color:#fff}
+.passos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.passos div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.passos .n{width:38px;height:38px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:800;margin-bottom:12px;font-family:Archivo,sans-serif}
+.entregas{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:26px}
+.entregas div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.entregas .q{font-family:Archivo,sans-serif;font-size:30px;font-weight:800;color:var(--acc);line-height:1}
+.entregas b{display:block;margin:6px 0 4px}
+.entregas p{font-size:15px;color:var(--mut);margin:0}
+table{width:100%;border-collapse:collapse;margin-top:24px;font-size:16px}
+th,td{padding:13px 14px;border-bottom:1px solid #2f323a;text-align:left;vertical-align:top}
+th{font-family:Archivo,sans-serif;font-size:17px}
+td.n{color:#e2a29b}td.s{color:#9fd3b2}
+.quem{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:24px}
+.quem div{border-radius:14px;padding:22px;background:var(--card);border:1px solid var(--line)}
+.quem ul{margin:8px 0 0;padding-left:20px}.quem li{margin-bottom:8px}
+.quem .nao{background:#f6ecea;border-color:#e9cdc8}
+.fontes{font-size:14px;color:var(--mut);margin-top:16px}
+.dado{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:24px}
+.dado div{background:var(--dark2);border-radius:14px;padding:20px;color:#efeae0}
+.dado .v{font-family:Archivo,sans-serif;font-size:clamp(34px,4vw,46px);font-weight:800;color:#fff;line-height:1}
+.dado p{font-size:15px;color:#bdb9b0;margin:8px 0 0}
+.oferta{max-width:760px;margin:26px auto 0;background:var(--card);border:2px solid var(--ink);border-radius:20px;padding:clamp(22px,4vw,36px);box-shadow:0 30px 60px -30px rgba(0,0,0,.35)}
+.pilha{list-style:none;margin:0 0 18px;padding:0}
+.pilha li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.pilha li span:last-child{white-space:nowrap;color:var(--mut)}
+.pilha li.bonus span:first-child::before{content:"Bônus · ";color:var(--acc);font-weight:700}
+.total{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin:14px 0}
+.total s{color:var(--mut)}
+.total .p{font-family:Archivo,sans-serif;font-size:clamp(46px,7vw,64px);font-weight:800;line-height:1}
+.aviso8{background:#fff4dc;border:1px solid #ecd59e;border-radius:12px;padding:12px 14px;font-size:15px;margin:14px 0}
+.oferta .btn{width:100%}
+.garantia{display:grid;grid-template-columns:120px minmax(0,1fr);gap:24px;align-items:center;max-width:820px;margin:0 auto}
+.selo{width:120px;height:120px;border-radius:50%;border:3px solid var(--ink);display:grid;place-items:center;text-align:center;font-family:Archivo,sans-serif;font-weight:800;line-height:1.05;font-size:15px}
+.selo b{font-size:36px;display:block}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+summary{cursor:pointer;padding:16px 18px;font-weight:600;min-height:44px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";font-weight:800;color:var(--acc)}
+details[open] summary::after{content:"–"}
+details p{padding:0 18px 16px;margin:0;color:#3d4048}
+.faq{max-width:820px;margin:24px auto 0}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(18,20,25,.97);color:#fff;padding:10px max(4vw,14px);display:flex;justify-content:space-between;align-items:center;gap:12px;transform:translateY(110%);transition:transform .3s}
+.barra.on{transform:none}
+.barra .btn{min-height:48px;padding:10px 20px;font-size:16px}
+.barra small{color:#a7a59f;display:block}
+footer{background:var(--dark);color:#8f8c86;font-size:14px;padding:36px max(5vw,18px) 96px}
+footer a{color:#cfcac0}
+.centro{text-align:center}
+.cross{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:22px}
+.cross a{display:block;padding:18px;border-radius:14px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none}
+.cross a b{display:block;font-family:Archivo,sans-serif;font-size:18px}
+@media(max-width:860px){.hero .grid{grid-template-columns:1fr}.passos{grid-template-columns:1fr}.quem{grid-template-columns:1fr}.plano{min-height:360px}}
+@media(max-width:600px){body{font-size:16px}.garantia{grid-template-columns:1fr;justify-items:center;text-align:center}table{font-size:14px}th,td{padding:10px 8px}.barra span.t{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.cena,.medidor .barra i,.dias span,.btn{transition:none}}
+</style>
+</head><body>
+<header class="hero"><div class="wrap" style="max-width:860px">
+<span class="kicker">Compra confirmada</span>
+<h1>Pronto. O seu material já está a caminho.</h1>
+<p class="sub">Confira o seu e-mail (e a caixa de spam): o acesso à área de membros chega em poucos minutos. Antes de sair, uma oferta que só aparece aqui.</p>
+</div></header>
+<section class="band"><div class="wrap" style="max-width:860px">
+<h2>Complete a linha com o Pacote Vida a Dois</h2>
+<p class="mut">Quem resolve uma dor costuma descobrir a próxima. Leve os outros três guias da linha por um preço menor do que comprar separado.</p>
+<div class="oferta">
+<ul class="pilha" id="itens"></ul>
+<div class="total"><span>Separado: <s id="soma">R$ 111</s></span><span class="p">R$ 97</span></div>
+<div class="aviso8"><b>Como recebe:</b> tudo chega na hora, no mesmo e-mail da sua compra. Garantia de 7 dias também no pacote.</div>
+<a class="btn" id="cta" href="https://pay.kiwify.com.br/Jr9Z3TP?src=obrigado">Sim, quero o Pacote por R$ 97</a>
+<p class="centro" style="margin:14px 0 0"><a href="#fim" class="mut">Não, obrigado. Quero só o que comprei.</a></p>
+</div>
+</div></section>
+<footer id="fim"><div class="wrap"><p>Homem Inteiro · Vida a Dois Masculina · materiais educativos. Dúvidas sobre o acesso: responda o e-mail da compra.</p><p>Apoio emocional gratuito 24 horas: CVV 188.</p></div></footer>
+<script>
+{
+const L={reconquista:["Reconquista Sem Implorar","plano de 21 dias, 30 mensagens e Conselheiro IA"],intimidade:["Intimidade Sem Ansiedade","21 dias para destravar a cabeça na hora H"],mapa:["Mapa do Prazer Dela","o prazer dela com ciência e 14 rituais do casal"],tamanho:["Além do Tamanho","14 dias para acabar com a comparação"]};
+let p="reconquista";try{const q=new URLSearchParams(location.search).get("p");if(q&&L[q])p=q;}catch(e){}
+const ul=document.getElementById("itens");
+Object.keys(L).filter(k=>k!==p).forEach(k=>{const li=document.createElement("li");const a=document.createElement("span");a.textContent=L[k][0]+" · "+L[k][1];const b=document.createElement("span");b.textContent="R$ 37";li.append(a,b);ul.append(li);});
+document.getElementById("cta").href="https://pay.kiwify.com.br/Jr9Z3TP?src=obrigado-"+p;
+}
+</script>
+</body></html>
